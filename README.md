@@ -1,5 +1,8 @@
 # Portfolio - Optimizer
 
+> [!WARNING]
+> **Deprecated（已废弃）**：不建议在新项目中使用。以下内容保留供现有用户参考。
+
 <table>
 <tr>
   <td>Latest Release</td>
